@@ -7,12 +7,17 @@
 
 <p align="center">warning, this is not the LTS</p>
 
-<h3 align="left">Installation:</h3>
-<pre>git clone https://github.com/drogonj/ft_transcendence && cd ft_transcendence</pre>
-<pre>vim .env-template</pre> then fill it with your own parameters and API key
-<pre>cp .env-template ./services/vault-init/.env</pre>
-<pre>docker-compose up --build</pre>
-then you can connect via: <a href="localhost:8080">localhost:8080</a>
+## Local development
+
+This repository is a fork of the [team project](https://github.com/drogonj/ft_transcendence).
+From the root of your checkout, prepare the local configuration.
+
+```sh
+cp .env-template services/vault-init/.env
+```
+
+Fill in the local copy with your development settings and OAuth credentials, then run `docker compose up --build`.
+Open [localhost on port 8080](https://localhost:8080).
 
 <h3 align="left">Features:</h3>
   • Django Framework as backend<br>
